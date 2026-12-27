@@ -32,7 +32,7 @@ Edit on [debuggex](https://www.debuggex.com/r/WeYxcD7Ghp5ekrPR/0#cheatsheet)
 
 ![image](https://cloud.githubusercontent.com/assets/383994/2627089/bd37da5c-bdf9-11e3-9c26-d2b02f46bc24.png)
 
-See [http://git-scm.com/book/ch4-1.html](http://git-scm.com/book/ch4-1.html) for more info.
+See [The Protocols](https://git-scm.com/book/en/v2/Git-on-the-Server-The-Protocols) in the Pro Git book.
 
 ## About
 
